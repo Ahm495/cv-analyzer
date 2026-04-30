@@ -1,7 +1,8 @@
 from huggingface_hub import InferenceClient
 import json, re, os
-from dotenv import load_dotenv
-load_dotenv()
+import streamlit as st
+import os
+token=st.secrets.get("HF_TOKEN") or os.getenv("HF_TOKEN")
 
 def chain1_extract_fields(hr_input: str) -> list:
     client = InferenceClient(

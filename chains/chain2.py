@@ -1,8 +1,9 @@
 from huggingface_hub import InferenceClient
 from pypdf import PdfReader
 import json, re, os
-from dotenv import load_dotenv
-load_dotenv()
+import streamlit as st
+import os
+token=st.secrets.get("HF_TOKEN") or os.getenv("HF_TOKEN")
 
 def extract_cv_text(pdf_file) -> str:
     reader = PdfReader(pdf_file)
