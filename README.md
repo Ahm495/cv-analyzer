@@ -123,13 +123,6 @@ json-repair
 
 ---
 
-## 📸 Screenshots
-
-| Step | Preview |
-|------|---------|
-| HR Input + Fields | ![step1](assets/step1.png) |
-| CV Upload | ![step2](assets/step2.png) |
-| Ranking Table | ![step3](assets/step3.png) |
 
 ---
 
