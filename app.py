@@ -1,8 +1,8 @@
 import streamlit as st
 import pandas as pd
-from chains.chain1 import chain1_extract_fields
-from chains.chain2 import extract_cv_text, chain2_parse_cv
-from chains.chain3 import chain3_match_and_score
+from llm_chains.chain1 import chain1_extract_fields
+from llm_chains.chain2 import extract_cv_text, chain2_parse_cv
+from llm_chains.chain3 import chain3_match_and_score
 
 st.set_page_config(page_title="CV Analyzer", page_icon="🤖", layout="wide")
 st.title("🤖 CV Analyzer")
