@@ -1,0 +1,5 @@
+streamlit
+langchain
+pypdf
+huggingface-hub
+python-dotenv
